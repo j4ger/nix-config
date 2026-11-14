@@ -20,7 +20,7 @@
       };
     };
 
-    nvidia-container-toolkit.enable = true;
+    nvidia-container-toolkit.enable = false;
     nvidia = {
       open = true;
       package = config.boot.kernelPackages.nvidiaPackages.stable;
@@ -131,7 +131,9 @@
         #MODE="0660", GROUP="plugdev"
         LABEL="solaar_end"
       '';
-      packages = with pkgs; [ via ];
+      packages = with pkgs; [ 
+        # via 
+      ];
     };
   };
 

@@ -25,7 +25,7 @@
     port = 3080;
   };
 
-  home.packages = with inputs.llm-agents.packages.${system}; [
+  home.packages = with pkgs; [
     chatgpt
     t3code
   ];

@@ -60,10 +60,12 @@
           "https://cache.nixos.org"
           "https://yazi.cachix.org"
           "https://nix-community.cachix.org"
+          "https://cache.numtide.com"
         ];
         trusted-public-keys = [
           "yazi.cachix.org-1:Dcdz63NZKfvUCbDGngQDAZq6kOroIrFoyO064uvLh8k="
           "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="
+          "niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g="
         ];
         trusted-users = [
           "root"
