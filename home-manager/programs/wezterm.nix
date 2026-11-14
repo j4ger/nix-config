@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   programs.wezterm = {
-    enable = true;
+    enable = false;
     extraConfig = ''
       local wezterm = require('wezterm');
       local config = wezterm.config_builder();

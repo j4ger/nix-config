@@ -26,9 +26,7 @@
   };
 
   home.packages = with inputs.llm-agents.packages.${system}; [
-    antigravity-cli
-    cli-proxy-api
-    codebuddy-code
-    zcode
+    chatgpt
+    t3code
   ];
 }

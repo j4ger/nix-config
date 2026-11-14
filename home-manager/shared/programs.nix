@@ -11,13 +11,11 @@
     # System utilities
     libnotify
     usbutils
-    micro
 
     # Development tools
     uv
     bun
     nodejs
-    rtk
     gh
 
     # Archive/compression
@@ -28,10 +26,6 @@
 
     # Image viewer
     qimgv
-    ueberzugpp
-
-    # Container tools
-    distrobox
   ];
 
   programs = {
@@ -95,11 +89,6 @@
           name = "j4ger";
           email = "xiayuxuan@live.com";
         };
-        url = {
-          "ssh://git@github.com:j4ger" = {
-            insteadOf = "https://github.com/j4ger/";
-          };
-        };
       };
     };
 
@@ -118,11 +107,5 @@
 
     # Git TUI
     lazygit.enable = true;
-
-    # Download
-    yt-dlp.enable = true;
-
-    # Nix tools
-    nix-index.enable = true;
   };
 }

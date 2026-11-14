@@ -6,27 +6,22 @@
 
     # Creative software
     qq
-    inkscape
+    # inkscape
     audacity
     haruna
     gimp3
     libreoffice
-    blender
-    siyuan
-    kicad-small
+    # blender
+    # siyuan
+    # kicad-small
     handbrake
     qalculate-qt
     lazydocker
     sioyek
-    zed-editor
-    kdePackages.kdenlive
-    (orca-slicer.override {
-      withNvidiaGLWorkaround = true;
-      glew = (glew.override {
-        enableEGL = false;
-      });
-    })
-    
+    # zed-editor
+    # kdePackages.kdenlive
+    orca-slicer
+
     # Networking/tools
     cloudflared
   ];

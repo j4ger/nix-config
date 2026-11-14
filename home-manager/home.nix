@@ -1,7 +1,6 @@
 { inputs, ... }:
 {
   imports = [
-    ./modules
     ./shared
     ./programs
     ./services

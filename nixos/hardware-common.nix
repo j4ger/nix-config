@@ -48,6 +48,11 @@
       linux-firmware
       sbctl
     ];
+
+    sessionVariables = {
+      BROWSER = "zen-beta";
+      EDITOR = "nvim";
+    };
   };
 
   services = {
