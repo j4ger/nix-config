@@ -28,6 +28,6 @@
   home.packages = with pkgs; [
     chatgpt
     antigravity-cli
-    orca
+    inputs.llm-agents.packages."${system}".orca
   ];
 }
