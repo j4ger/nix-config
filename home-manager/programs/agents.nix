@@ -27,6 +27,7 @@
 
   home.packages = with pkgs; [
     chatgpt
-    t3code
+    antigravity-cli
+    orca
   ];
 }
