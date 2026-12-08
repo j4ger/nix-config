@@ -29,5 +29,6 @@
     chatgpt
     antigravity-cli
     inputs.llm-agents.packages."${system}".orca
+    inputs.llm-agents.packages."${system}".opencode2
   ];
 }
