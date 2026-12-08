@@ -139,6 +139,17 @@
   security.polkit.enable = true;
   security.sudo.enable = true;
   security.rtkit.enable = true;
+  security.pam.loginLimits = [
+    {
+      domain = "j4ger";
+      type = "-";
+      item = "memlock";
+      value = "unlimited";
+    }
+  ];
+  systemd.user.settings.Manager = {
+    DefaultLimitMEMLOCK = "infinity";
+  };
 
   catppuccin = {
     enable = true;

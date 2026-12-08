@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, config, ... }:
 {
   environment.systemPackages = with pkgs; [
     gcc
@@ -15,10 +15,16 @@
       extraPkgs = pkgs: [ pkgs.libxshmfence ];
     })
     comma
+    libsecret
   ];
 
   programs = {
-    nix-ld.enable = true;
+    nix-ld = {
+      enable = true;
+      libraries = [
+        config.hardware.nvidia.package
+      ];
+    };
     fish.enable = true;
     steam = {
       enable = true;
