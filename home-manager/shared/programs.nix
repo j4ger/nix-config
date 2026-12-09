@@ -26,6 +26,8 @@
 
     # Image viewer
     qimgv
+
+    wl-clipboard
   ];
 
   programs = {
