@@ -26,8 +26,8 @@
   };
 
   home.packages = with pkgs; [
-    chatgpt
-    antigravity-cli
+    inputs.llm-agents.packages."${system}".codex
+    inputs.llm-agents.packages."${system}".antigravity-cli
     inputs.llm-agents.packages."${system}".orca
     inputs.llm-agents.packages."${system}".opencode2
   ];
